@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Employee</title>
+</head>
+<body>
+<div style="margin:0; height:100vh; flex-direction:column; display:flex; justify-content:center; align-items:center;">
+<h2>Register Employee</h2>
+
+<form action="/registerpage" method="post">
+
+    Name:
+    <input type="text" name="name" required>
+    <br><br>
+
+    Age:
+    <input type="number" name="age" min="20" max="60" required>
+    <br><br>
+
+    Designation:
+    <select name="designation" required>
+        <option value="">--Select--</option>
+        <option value="Manager">Manager</option>
+        <option value="Programmer">Programmer</option>
+        <option value="Tester">Tester</option>
+    </select>
+    <br><br>
+
+    <!-- Buttons -->
+    <button type="reset">NO (Re-enter Details)</button>
+    <button type="submit">YES (Submit)</button>
+
+</form>
+</div>
+</body>
+</html>
+

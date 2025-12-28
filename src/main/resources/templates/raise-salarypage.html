@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raise Salary</title>
+</head>
+<body>
+<div style="margin:0; height:100vh; display:flex; justify-content:center; align-items:center;">
+<h2>Search Employee & Raise Salary</h2>
+
+<form action="/raise-salary" method="post">
+
+    Employee Name:
+    <input type="text" name="name" required>
+    <br><br>
+
+    Raise Salary Percentage (1 - 10):
+    <input type="number" name="num" min="1" max="10" required>
+    <br><br>
+
+    <button type="submit">Raise Salary</button>
+
+</form>
+</div>
+</body>
+</html>
